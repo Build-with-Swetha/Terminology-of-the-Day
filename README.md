@@ -64,3 +64,5 @@ Approach What It Means Impact on Clean Core Green field Starting from scratch wi
 
 Technical debt: means the extra work or problems that build up over time when quick or short-term solutions are used instead of proper, long-term ones.
 It’s like taking a shortcut in coding or system design to deliver something faster — but later, you’ll have to “pay it back” by fixing or improving it.
+
+Vector Engine: Hardware: A component that is used to handles complex mathematical calculations (reduces CPU load). Software: Allows for fast, scalable processing of unstructured data (text, images) to provide context-aware results.
